@@ -4,6 +4,7 @@ import './index.css';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
+console.log("Testing Git");
 
 root.render (
   <React.StrictMode>
